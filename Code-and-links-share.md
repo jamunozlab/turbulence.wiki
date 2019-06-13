@@ -1,0 +1,13 @@
+w, b, X, Y = np.array([[1.],[2.]]), 2., np.array([[1.0, 2.0, -1.0],[3.0, 4.0, -3.2]]), np.array([[1, 0, 1]])
+ 
+def sigmoid(Z):
+    s = 1/(1+np.exp(-Z))
+    return s
+ 
+A = sigmoid(np.dot(w.T, X) + b)
+ 
+cost = Y * np.log(A) + ((1-Y) * np.log(1-A))
+ 
+-cost.sum() / 3
+ 
+Last one evaluates to 5.801545319394553
