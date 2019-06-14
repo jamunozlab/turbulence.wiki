@@ -1,3 +1,9 @@
+# Rad commands
+/shared/Ansys/ansys_inc/v193/fluent/bin/fluent 3d -t8 -platform=intel -slurm -g -I test.jou
+
+# Code snippets
+
+## ML
 w, b, X, Y = np.array([[1.],[2.]]), 2., np.array([[1.0, 2.0, -1.0],[3.0, 4.0, -3.2]]), np.array([[1, 0, 1]])
  
 def sigmoid(Z):
